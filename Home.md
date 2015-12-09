@@ -5,8 +5,7 @@ I'm a developer that continuously is executing different kind of long tasks and 
 ##Are these libraries useful?
 I hope so, in my little experience they are very useful. Besides the prior anounced uses, this libraries are also useful for System Admins, for different tasks, I don't know, for example brute-force telnet/ssh attacks can be detected in real time by receiving an notification when an user puts its password incorrectly five times in a row. Maybe, a technical service assistant would like to provide an VIP treatment to an specific client by knowing when the product has failed and resolving it before even get officially notified about the error.
 
-##API
-Coming soon...
+##API (Coming soon...)
 ###Bash
 ###C++
 ###Java
